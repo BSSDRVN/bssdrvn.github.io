@@ -326,6 +326,10 @@ a.active {
   transition: all 0.2s ease;
 }
 
+.music-button.notop {
+  margin-top: 0rem;
+}
+
 .music-button:hover {
   background: #111;
   color: #fff;
